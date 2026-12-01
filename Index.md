@@ -9,5 +9,6 @@ I had never used a sound recorder before this assignment but I actually really e
 ## Road to Recovery Short Video
 [Link to Full Video Here](https://youtu.be/aH6vrMdQv3M)
 ## Thermometer Circuitry Project
+![Image of thermometer](imageofthermometer.png)
 
 ## Machine Embroidery Friend
